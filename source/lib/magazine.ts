@@ -42,7 +42,7 @@ export const posts: Post[] = [
   {
     slug: "titanium-ultrasound-lifting-what-it-actually-tightens-kuala-lumpur",
     key: "titaniumUltrasoundGuide",
-    cover: "/images/magazine/titanium-ultrasound-lifting-what-it-actually-tightens-kuala-lumpur-cover.webp",
+    cover: "/images/magazine/titanium-jawline-illustration.webp",
   },
   {
     slug: "post-surgery-caregiver-guide-kuala-lumpur",
