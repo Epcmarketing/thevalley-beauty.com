@@ -84,7 +84,7 @@
       },
       "titanium": {
         "name": "Titanium Ultrasound Lifting",
-        "desc": "Focused ultrasound V-line definition with same-day visible lift, Sri Hartamas–Mont Kiara"
+        "desc": "Explore treatment options for the jawline and lower face in Sri Hartamas."
       }
     },
     "areaTag": "Mont Kiara · Sri Hartamas, Kuala Lumpur"
@@ -270,7 +270,8 @@
       },
       {
         "q": "Where are you located?",
-        "a": "We are based in Kuala Lumpur, Malaysia. The exact address and directions are shared with you when you book your consultation."
+        "a": "You’ll find us at Lot 22-1, Wisma Rapid, Jalan 30/70A, Desa Sri Hartamas, 50480 Kuala Lumpur, Malaysia.",
+        "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Lot+22-1%2C+Wisma+Rapid%2C+Jalan+30%2F70A%2C+Desa+Sri+Hartamas%2C+50480+Kuala+Lumpur"
       },
       {
         "q": "How much do procedures cost?",

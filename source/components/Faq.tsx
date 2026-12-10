@@ -44,6 +44,9 @@ export function Faq({ dict }: { dict: Pick<Dictionary, "faq"> }) {
                 >
                   <p className="min-h-0 max-w-2xl text-base leading-relaxed text-ink-soft">
                     {item.a}
+                    {"directionsUrl" in item && item.directionsUrl && (
+                      <> <a href={item.directionsUrl} tabIndex={isOpen ? 0 : -1} className="underline">Get directions</a></>
+                    )}
                   </p>
                 </dd>
               </div>
