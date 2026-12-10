@@ -112,8 +112,8 @@
         "label": "Board-certified specialists"
       },
       {
-        "value": "3",
-        "label": "Languages spoken"
+        "value": "4",
+        "label": "Reception languages"
       }
     ]
   },
@@ -208,7 +208,7 @@
     "steps": [
       {
         "title": "Private consultation",
-        "body": "A one-to-one assessment with your surgeon — in English, Bahasa Malaysia or 中文 — to understand your goals, review your medical history and discuss realistic outcomes."
+        "body": "A one-to-one assessment with your surgeon to understand your goals, review your medical history and discuss realistic outcomes."
       },
       {
         "title": "Personalised plan",
@@ -257,8 +257,8 @@
         "a": "Yes. Every procedure begins with a private consultation so the surgeon can assess your suitability, explain the options and agree a plan with you. Many concerns can also be addressed non-surgically."
       },
       {
-        "q": "Which languages does your team speak?",
-        "a": "Our team supports English, Mandarin Chinese and Korean, so you can discuss your treatment comfortably in your own language."
+        "q": "Which languages can I use to book or ask a question?",
+        "a": "For bookings and enquiries, contact us on WhatsApp or speak to reception in English, Mandarin Chinese, Bahasa Malaysia or Korean."
       },
       {
         "q": "Are the before & after photos real patients?",
@@ -286,7 +286,7 @@
       "The Valley Beauty Medical Spa was founded on a simple belief: cosmetic and aesthetic medicine should feel safe, private and honest. Our team brings more than a decade of dedicated experience in cosmetic surgery and aesthetic treatments to patients from across our diverse community in Mont Kiara and Sri Hartamas.",
       "We chose Desa Sri Hartamas for our flagship because it gives our patients quiet, easy access in the heart of Kuala Lumpur — minutes from Mont Kiara, Bukit Tunku, Damansara Heights and Bangsar. The space was designed to feel less like a hospital and more like a calm, refined retreat, because the way a clinic feels affects how you experience your care.",
       "Every consultation starts the same way — with listening. We ask about your goals, your medical history and what has and hasn't worked for you in the past. From there, we either propose a plan we genuinely believe in, or we tell you when a procedure isn't the right fit. We see this as part of long-term care, not a single transaction.",
-      "We work in English, Bahasa Malaysia and Mandarin Chinese, and we treat every patient with the same standard of unrushed attention. Our before-and-after images, patient reviews and structured aftercare are all real outcomes from our clinic — not stock material — so what you see here is what you can expect from us."
+      "We treat every patient with the same standard of unrushed attention. Our before-and-after images, patient reviews and structured aftercare are all real outcomes from our clinic — not stock material — so what you see here is what you can expect from us."
     ],
     "missionTitle": "Our mission",
     "mission": "To deliver natural-looking, medically sound results in a calm, spa-like environment — and to be honest about what each procedure can and cannot achieve. We measure success by how our patients feel six months and six years after a procedure, not just on the day they leave the clinic.",
@@ -318,7 +318,7 @@
     "liposuction": {
       "overview": "Liposuction is a body-contouring procedure that removes pockets of stubborn fat which resist diet and exercise, refining areas such as the abdomen, waist, flanks, thighs, arms and the area beneath the chin. It is designed to reshape and define your silhouette — not to reduce overall body weight. At our Kuala Lumpur clinic the technique is planned around your individual proportions so the result looks balanced and natural rather than over-thinned.",
       "whoFor": "Liposuction suits people who are close to a stable, healthy weight but have localised fat that will not shift despite a consistent diet and regular exercise. It is not a treatment for general weight loss or obesity, and it cannot replace healthy habits. During your consultation we assess your skin quality, the area of concern and your medical history to confirm whether you are a suitable candidate.",
-      "how": "Treatment begins with a private consultation in English, Mandarin, Korean or Japanese, where the surgeon maps the areas to be treated and agrees a plan with you. On the day, fine cannulas are used to loosen and remove fat through small, discreet incisions, with anaesthesia appropriate to the size of the area. Several zones can often be addressed in one session. The incisions are tiny and placed to be as inconspicuous as possible.",
+      "how": "Treatment begins with a private consultation, where the surgeon maps the areas to be treated and agrees a plan with you. On the day, fine cannulas are used to loosen and remove fat through small, discreet incisions, with anaesthesia appropriate to the size of the area. Several zones can often be addressed in one session. The incisions are tiny and placed to be as inconspicuous as possible.",
       "benefits": [
         "Targets localised, diet-resistant fat deposits",
         "Refines body contour, waistline and proportion",
@@ -737,7 +737,7 @@
   },
   "contactPage": {
     "title": "Book a Consultation",
-    "lead": "Tell us a little about your goals. Our Mont Kiara · Sri Hartamas team will reply on WhatsApp to arrange your private, no-obligation consultation — usually within the same working day. Our team replies on WhatsApp — typically within the same working day during clinic hours, in English, Bahasa Malaysia or Mandarin Chinese. There is no obligation, no pressure to book, and no charge for the first reply: we use it to understand whether the treatment you have in mind is the right starting point, and to suggest the next step honestly.",
+    "lead": "For bookings and enquiries, contact us on WhatsApp or speak to reception in English, Mandarin Chinese, Bahasa Malaysia or Korean. Tell us your preferred appointment time and which treatment you would like to discuss.",
     "form": {
       "name": "Your name",
       "contact": "Phone or email",
@@ -762,7 +762,7 @@
       },
       {
         "heading": "How we follow up after your enquiry",
-        "body": "After you send us a message, our team replies on WhatsApp — typically within the same working day during clinic hours. We confirm the time you prefer, send you the clinic address with a Google Maps link, and let you know what to bring (a make-up free face for skin consultations, or a list of your current medications). If you'd prefer to call, our team speaks English, Bahasa Malaysia and Mandarin Chinese."
+        "body": "After you send us a message, our team replies on WhatsApp — typically within the same working day during clinic hours. We confirm the time you prefer, send you the clinic address with a Google Maps link, and let you know what to bring (a make-up free face for skin consultations, or a list of your current medications)."
       },
       {
         "heading": "Visiting us in Desa Sri Hartamas",
@@ -3472,13 +3472,13 @@
       "areaName": "Mont Kiara",
       "eyebrow": "Serving Mont Kiara",
       "title": "Aesthetic & Cosmetic Surgery Clinic Near Mont Kiara",
-      "lead": "Our clinic is in Desa Sri Hartamas, Kuala Lumpur, serving visitors from Mont Kiara. Consultations are available in English, Bahasa Malaysia and Chinese.",
+      "lead": "Our clinic is in Desa Sri Hartamas, Kuala Lumpur, serving visitors from Mont Kiara.",
       "metaTitle": "Aesthetic Clinic Near Mont Kiara | The Valley Beauty",
       "metaDescription": "Visit our Desa Sri Hartamas clinic near Mont Kiara for aesthetic and cosmetic surgery consultations. Explore treatments, directions and appointment information.",
       "sections": [
         {
           "heading": "A trusted aesthetic clinic for Mont Kiara residents",
-          "body": "Mont Kiara is one of Kuala Lumpur's most international neighbourhoods, home to families and professionals who expect refined, clinic-grade aesthetic care. Our medical spa serves the Mont Kiara community from our flagship in Desa Sri Hartamas — a short drive from Solaris Mont Kiara, 1 Mont Kiara, Mont Kiara 2, Plaza Mont Kiara, Verve Suites and the Garden International School. Consultations are unhurried, results are planned around your anatomy and lifestyle, and every step is explained in English, Bahasa Malaysia or Mandarin Chinese."
+          "body": "Mont Kiara is one of Kuala Lumpur's most international neighbourhoods, home to families and professionals who expect refined, clinic-grade aesthetic care. Our medical spa serves the Mont Kiara community from our flagship in Desa Sri Hartamas — a short drive from Solaris Mont Kiara, 1 Mont Kiara, Mont Kiara 2, Plaza Mont Kiara, Verve Suites and the Garden International School. Consultations are unhurried, results are planned around your anatomy and lifestyle."
         },
         {
           "heading": "Treatments offered to Mont Kiara patients",
@@ -3495,8 +3495,8 @@
       ],
       "faq": [
         {
-          "q": "Do you offer consultations in English, Chinese or Malay?",
-          "a": "Yes. Our team consults in English, Bahasa Malaysia and Mandarin Chinese, so you can discuss treatments comfortably in your own language."
+          "q": "Which languages can I use to book or ask a question?",
+          "a": "For bookings and enquiries, contact us on WhatsApp or speak to reception in English, Mandarin Chinese, Bahasa Malaysia or Korean."
         },
         {
           "q": "How long does it take to reach the clinic from Mont Kiara?",
@@ -3544,8 +3544,8 @@
           "a": "Please ask the team about current parking options and charges before your visit. Parking availability is not guaranteed."
         },
         {
-          "q": "Can I consult in Mandarin, English or Malay?",
-          "a": "Yes. Our consultations are offered in English, Bahasa Malaysia and Mandarin Chinese, with written aftercare available in the language you are most comfortable with."
+          "q": "Which languages can I use to book or ask a question?",
+          "a": "For bookings and enquiries, contact us on WhatsApp or speak to reception in English, Mandarin Chinese, Bahasa Malaysia or Korean."
         }
       ]
     }
