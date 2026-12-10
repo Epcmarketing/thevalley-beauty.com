@@ -208,6 +208,11 @@ export default async function TreatmentPage({
             <section className="mt-14 border-t border-sand pt-10">
               <h2 className="text-[11px] tracking-[0.28em] uppercase text-gold">{bodyHeadings?.whoFor ?? ui.whoFor}</h2>
               <p className="mt-5 text-lg leading-relaxed text-ink-soft">{renderWithLinks(proc.whoFor, base)}</p>
+              {locale === "ja" && slug === "facelift" && (
+                <p className="mt-5 text-lg leading-relaxed text-ink-soft">
+                  {renderWithLinks("[フェイスリフトで改善しやすい悩み](magazine/what-a-facelift-does-and-does-not-fix/)と、肌質や頬のこけなど別に考えたい悩みについては、こちらの記事で解説しています。", base)}
+                </p>
+              )}
             </section>
 
             {/* What the procedure involves */}
