@@ -225,6 +225,11 @@ export default async function TreatmentPage({
             <section className="mt-14 border-t border-sand pt-10">
               <h2 className="text-[11px] tracking-[0.28em] uppercase text-gold">{bodyHeadings?.recovery ?? ui.recovery}</h2>
               <p className="mt-5 text-lg leading-relaxed text-ink-soft">{renderWithLinks(proc.recovery, base)}</p>
+              {locale === "ko" && slug === "rhinoplasty" && (
+                <p className="mt-5 text-lg leading-relaxed text-ink-soft">
+                  {renderWithLinks("수술 후 부목을 착용하는 이유와 제거 당일의 과정은 [코수술 후 부목 착용과 제거 과정](magazine/rhinoplasty-splint-removal-kuala-lumpur/)에서 확인하실 수 있습니다.", base)}
+                </p>
+              )}
             </section>
 
             {/* Risks & considerations */}
