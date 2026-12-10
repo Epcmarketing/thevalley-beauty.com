@@ -3,4 +3,4 @@
 :HL["/_next/static/media/jost-s.p.0yilzy8g.4zbn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/images/home/hero-1-mobile.avif","image",{"type":"image/avif","fetchPriority":"high","media":"(max-width: 639px)"}]
 :HL["/images/home/hero-1-desktop.avif","image",{"type":"image/avif","fetchPriority":"high","media":"(min-width: 640px)"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":0,"slots":{"children":{"name":"(en)","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"0nDE-j3oUzk_hK4juXavc"}
+0:{"tree":{"name":"","param":null,"prefetchHints":0,"slots":{"children":{"name":"(en)","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"8WEk1XBt0G9rNKS0I1cla"}
