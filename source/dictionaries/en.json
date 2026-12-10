@@ -76,7 +76,7 @@
       },
       "whiteningDrip": {
         "name": "Whitening Drip",
-        "desc": "Brightening IV wellness infusion in Kuala Lumpur"
+        "desc": "An IV infusion puts a preparation directly into a vein. A label such as “whitening drip” does not identify its ingredients, establish a skin-lightening benefit or tell you whether that use is approved in Malaysia."
       },
       "onda": {
         "name": "Sculpt Pro Coolwaves™",
@@ -339,6 +339,10 @@
         {
           "q": "Does liposuction hurt?",
           "a": "Anaesthesia is used to control pain during surgery. Soreness, swelling, bruising and tightness can occur afterwards. Discomfort varies with the treatment area and individual recovery; your surgeon will advise on pain relief and aftercare."
+        },
+        {
+          "q": "What should an abdominal liposuction quote include?",
+          "a": "One abdominal quote might cover the lower abdomen while another also covers the upper abdomen or flanks. Ask the surgeon to mark the intended area. Request an itemised quote for surgeon and anaesthesia fees, facility fees, garments or other aftercare supplies, and reviews. Ask which additional costs could arise."
         }
       ]
     },
@@ -352,7 +356,7 @@
         "Tailored to your anatomy and ethnic profile",
         "Can address breathing concerns when present"
       ],
-      "recovery": "A splint is generally worn for about a week, and bruising or swelling around the eyes eases over two to three weeks. You can usually return to everyday activities within one to two weeks, avoiding strenuous exercise for longer. The tip continues to refine subtly over several months as residual swelling resolves.",
+      "recovery": "For home or desk work, ask when you can concentrate comfortably and fit in the first review. If you meet clients, allow for bruising and swelling that may still show after the splint comes off. If your job involves lifting or strenuous activity, ask the surgeon when those duties are safe to resume. Splint removal is a separate milestone. Read [what happens at the splint review](magazine/rhinoplasty-splint-removal-kuala-lumpur/).",
       "considerations": "Rhinoplasty is technically demanding and results take time to settle. Risks include swelling, asymmetry, changes in sensation, or — uncommonly — a need for minor revision. The nose is also affected by healing and your underlying tissue, which can influence the final shape. We discuss all of this honestly so your decision is well informed.",
       "faq": [
         {
@@ -391,8 +395,8 @@
           "a": "Most visible swelling and bruising settle within one to two weeks, though this varies between individuals."
         },
         {
-          "q": "What should I discuss at my Eye Treatment consultation?",
-          "a": "Bring a list of questions about the changes around your eyes you want to discuss, any previous eye procedures and your expectations. Share your medical history and current medicines with the clinician. Ask about suitability, limitations, risks, alternatives and aftercare before deciding whether to proceed."
+          "q": "How do buried sutures and an incisional double-eyelid procedure compare?",
+          "a": "Buried sutures form a crease with stitches. An incisional procedure lets the surgeon reach tissue through an eyelid incision. Both are medical procedures. Ask how skin thickness, excess skin and any previous eyelid surgery affect your options. Discuss visible swelling, scar care, time away from work and the possibility of an uneven or changing crease."
         }
       ]
     },
@@ -422,8 +426,9 @@
           "a": "No. Depending on your concerns, a more limited lift or a combination of treatments may be more appropriate."
         },
         {
-          "q": "What should I discuss at my Facelift consultation?",
-          "a": "Bring a list of questions about the facial areas that concern you, previous treatments and the recovery arrangements you would need. Share your medical history and current medicines with the clinician. Ask about suitability, limitations, risks, alternatives and aftercare before deciding whether to proceed."
+          "q": "Which three recovery questions should I bring to my facelift consultation?",
+          "a": "1. Given my work and daily routine, when might I return to work or meet clients?\n2. How will my first review be arranged, and should I organise a lift home or someone to stay with me?\n3. Which changes need immediate medical attention, and which can wait for my scheduled review?",
+          "afterRecovery": true
         }
       ]
     },
@@ -453,8 +458,8 @@
           "a": "Many people can still breastfeed, but this depends on the technique and individual factors, which we discuss beforehand."
         },
         {
-          "q": "What should I discuss at my Breast Implant consultation?",
-          "a": "Bring a list of questions about your goals for size and shape, any previous breast procedures and questions about long-term follow-up. Share your medical history and current medicines with the clinician. Ask about suitability, limitations, risks, alternatives and aftercare before deciding whether to proceed."
+          "q": "What follow-up should I clarify before breast implant surgery?",
+          "a": "Who arranges my early review and how do I reach the clinical team if a concern comes up? Ask which visits, scans or tests cost extra. Keep the implant card with the manufacturer, model and serial or lot number for each side. Ask how implant type and your medical history affect long-term follow-up."
         }
       ]
     },
@@ -484,8 +489,8 @@
           "a": "Yes. It is often combined with rhinoplasty or jawline treatments to improve overall facial harmony."
         },
         {
-          "q": "What should I discuss at my Chin Implant consultation?",
-          "a": "Bring a list of questions about your profile goals, any previous facial procedures and the options you want to compare. Share your medical history and current medicines with the clinician. Ask about suitability, limitations, risks, alternatives and aftercare before deciding whether to proceed."
+          "q": "What should I ask before choosing a chin implant?",
+          "a": "Can an implant achieve the profile change I want? Does my concern also involve my bite or jaw position? What alternatives should I consider and what are their risks? How would recovery, reviews and a possible revision be managed?"
         }
       ]
     },
@@ -565,7 +570,7 @@
         "Stimulates renewal for clearer skin",
         "Minimal downtime between sessions"
       ],
-      "recovery": "Mild redness may last a few hours and most people return to their routine the same day. Results build over a course of sessions as pigment clears and the skin renews. Diligent sun protection protects and prolongs your result. A mild pink flush for an hour or two is typical. You can apply gentle skincare and SPF the next morning; we ask you to skip strong actives (acids, retinol) for 48 hours.",
+      "recovery": "Follow the instructions for the treated area, especially if skin is raw or needs a dressing. Ask when to restart sunscreen and skincare. For the journey home and your next workday, see [sun protection after pico laser](magazine/pico-laser-aftercare-sun-protection-kuala-lumpur/).",
       "considerations": "Pigmentation conditions such as melasma can be stubborn and may recur, so realistic expectations matter. Incorrect settings can risk irritation, which is why we assess your skin type carefully and treat conservatively. Sun exposure between sessions can undo progress. Pico laser is most effective when sessions are spaced four to six weeks apart, with strict sun protection in between. We use lower energies for darker skin tones to reduce the risk of post-inflammatory pigmentation, and we always start with a patch test for first-time patients.",
       "faq": [
         {
@@ -607,6 +612,11 @@
         {
           "q": "Does laser hair removal hurt?",
           "a": "You may feel brief heat or a snapping sensation similar to a rubber band against the skin. Sensitivity varies by area and person. Cooling can help with discomfort; temporary redness and swelling around hair follicles may occur afterwards."
+        },
+        {
+          "q": "How do I compare laser hair removal prices in Kuala Lumpur?",
+          "a": "Area: Ask whether underarms means both sides and whether full legs includes the edges you want treated.\nPackage: Is the price per visit or for a course? How many visits are included, and when do they expire?\nExtras: Ask about the first consultation, extra visits and maintenance.\nCompare the same area first, then divide the package price by the number of included visits. That average cannot predict your total cost. Tell reception the areas you want quoted.",
+          "askReception": true
         }
       ]
     },
@@ -629,53 +639,44 @@
         },
         {
           "q": "How often should I have it?",
-          "a": "It works best as a course; frequency is advised based on your skin and goals."
+          "a": "Agree on a review point with the clinician before committing to repeat visits. Ask what would prompt a change of plan."
         },
         {
           "q": "Is there any downtime?",
           "a": "None — it is a gentle, relaxing treatment and you can continue your day straight after."
         },
         {
-          "q": "What should I discuss at my Cell Light Therapy consultation?",
-          "a": "Bring a list of questions about your skin concerns, previous treatments and the light device and treatment protocol being proposed. Share your medical history and current medicines with the clinician. Ask about suitability, limitations, risks, alternatives and aftercare before deciding whether to proceed."
+          "q": "What is LED light therapy, and what should I ask before booking?",
+          "a": "LED therapy exposes skin to light from light-emitting diodes. Ask which device the clinic would use for your particular skin concern, what change to look for and when to reassess whether it is worth continuing. Tell the clinician about recent medicines, light sensitivity and active skin problems before deciding."
         }
       ]
     },
     "whiteningDrip": {
-      "overview": "A whitening IV drip delivers antioxidants and nutrients to support skin radiance and overall wellness from within. It is administered by trained medical staff following a health check, as part of a considered wellness approach rather than a quick fix, and results are supportive and gradual.",
-      "whoFor": "It may suit people looking to support skin radiance and general wellbeing alongside good skincare, nutrition and sun protection. A health check is required first, and it is not suitable for everyone. We review your health history before recommending any infusion.",
-      "how": "After a suitability check and discussion of your health history, the infusion is administered by trained medical staff in a comfortable, private setting. The session is straightforward and monitored, and we advise a sensible schedule based on your goals rather than encouraging unnecessary frequency.",
+      "overview": "An IV infusion puts a preparation directly into a vein. A label such as “whitening drip” does not identify its ingredients, establish a skin-lightening benefit or tell you whether that use is approved in Malaysia.",
+      "whoFor": "If uneven pigmentation is your concern, ask a doctor what may be causing it and what options have evidence for your skin condition.",
+      "how": "Ask for the product name, registration number and approved product information. Check the exact formulation in Malaysia’s National Pharmaceutical Regulatory Agency (NPRA) register. A registered medicine may be approved for a different indication. See [how to check the Malaysian product record](magazine/what-iv-drips-can-and-cannot-do-for-skin/).",
       "benefits": [
-        "Supports skin radiance from within",
-        "Antioxidant and nutrient infusion",
-        "Administered by trained medical staff",
-        "Part of a considered wellness approach"
+        "Exact product and active ingredients",
+        "Dosage form and approved route",
+        "Registered indication and evidence for the proposed use"
       ],
-      "recovery": "There is no downtime; you can continue your day as normal after the infusion. Any effects on radiance are supportive and build with a sensible schedule alongside healthy habits and sun protection. There is no downtime. You can resume work, exercise and travel immediately after the appointment.",
-      "considerations": "An IV drip is a medical procedure and is not suitable for everyone; a health check is essential and we discuss your history first. Claims of dramatic skin-whitening should be treated with caution — we focus on safe, realistic support for radiance rather than over-promising. Drips are not a one-time event. In our practice we recommend an initial short course followed by spaced maintenance, paired with daily SPF and a consistent home routine — without those two basics, the visible benefit fades faster. We screen for allergies and any underlying conditions before the first session.",
+      "recovery": "After an infusion, seek urgent medical care for breathing difficulty, faintness or rapidly worsening symptoms. For increasing pain or redness at the infusion site, contact a clinician promptly.",
+      "considerations": "Risks include allergic reactions and infection. A supplement labelled for oral use is not an injectable preparation. Ask a doctor to check the ingredients, route and indication together.",
       "faq": [
         {
-          "q": "Is an IV drip safe?",
-          "a": "Drips are administered by trained medical staff after a suitability check, and we discuss your health history first."
+          "q": "What risks should I ask about?",
+          "a": "Risks include allergic reactions and infection. A supplement labelled for oral use is not an injectable preparation. Ask a doctor to check the ingredients, route and indication together."
         },
         {
-          "q": "How often should I have a drip?",
-          "a": "Frequency depends on your goals and health; we advise a sensible plan and avoid unnecessary sessions."
-        },
-        {
-          "q": "Will it dramatically whiten my skin?",
-          "a": "We focus on supporting radiance realistically alongside good skincare and sun protection, rather than over-promising results."
-        },
-        {
-          "q": "What should I discuss at my Whitening Drip consultation?",
-          "a": "Bring a list of questions about your reason for considering an infusion, its proposed ingredients and evidence, and whether it is appropriate for you. Share your medical history and current medicines with the clinician. Ask about suitability, limitations, risks, alternatives and aftercare before deciding whether to proceed."
+          "q": "Does a registration number confirm approval for whitening?",
+          "a": "No. Match the product, formulation and route to its Malaysian registration and read the approved indications. An oral or topical product record cannot establish approval for IV cosmetic use."
         }
       ]
     },
     "onda": {
       "overview": "Sculpt Pro uses Coolwaves™ — patented microwave energy that passes selectively through the skin's surface to reach the dermis and the fat layer beneath, where laxity and stubborn pockets actually develop. One platform covers two jobs: tightening the jawline, lower face and neck, and contouring localised fat on the body, with less energy spent at the surface than traditional thermal treatments — so sessions feel gentler while heat builds precisely where it is needed, without surgery or downtime.",
       "whoFor": "On the face, Sculpt Pro suits early to moderate laxity: a softening jawline, deepening smile lines, fine crepey skin on the neck, and maintenance after eye-area procedures — some clients alternate it with [HIFU lifting](treatments/hifu-lifting), and we recommend one, the other, or a combination only where it genuinely adds value. On the body, it suits people near a stable weight with defined pockets — a lower-belly pouch, love handles, inner thighs or 'bat-wing' arms. It is not a weight-loss method: where the volume is larger, [liposuction](treatments/liposuction) remains the more decisive answer, and we will tell you honestly which side of that line you are on.",
-      "how": "Sculpt Pro's three patented handpieces span face and body. The 3mm Pocket tip treats precise zones such as around the eyes and mouth; the 7mm Shallow tip works the cheeks, jawline, double chin and upper arms at the shallow fat layer; and the 12mm Deep tip reaches deeper, stubborn deposits on the abdomen, hips and thighs. Because the energy passes the surface selectively, heat concentrates where it matters with less surface discomfort — the same warmth that disrupts fat also stimulates tightening, which is what distinguishes Sculpt Pro from cold-based treatments and complements our [non-invasive body sculpting](treatments/body-sculpting) options. Most sessions take thirty to forty-five minutes, with no incisions and no anaesthesia.",
+      "how": "Sculpt Pro's three patented handpieces span face and body. The 3mm Pocket tip treats precise zones such as around the eyes and mouth; the 7mm Shallow tip works the cheeks, jawline, double chin and upper arms at the shallow fat layer; and the 12mm Deep tip reaches deeper, stubborn deposits on the abdomen, hips and thighs. Because the energy passes the surface selectively, heat concentrates where it matters with less surface discomfort — the same warmth that disrupts fat also stimulates tightening, which is what distinguishes Sculpt Pro from cold-based treatments and complements our [non-invasive body sculpting](treatments/body-sculpting) options. Most sessions take thirty to forty-five minutes, with no incisions and no anaesthesia. For questions about device names and what a quote covers, see our [ONDA vs HIFU comparison](magazine/hifu-vs-onda-vs-titanium-ultrasound-which-lift/).",
       "benefits": [
         "One platform for facial tightening and body contouring",
         "Selective Coolwaves™ reach the layers where laxity and fat sit",
@@ -834,7 +835,7 @@
     "posts": {
       "picoLaserAftercare": {
         "title": "Pico Laser Aftercare: Skincare, Sun Protection & Recovery (2027 Guide)",
-        "excerpt": "Learn how to care for your skin after pico laser, from gentle cleansing and moisturising to sun protection in Malaysia, restarting skincare and knowing when to contact your treating clinician.",
+        "excerpt": "Going to work or driving tomorrow? Plan a shaded route, wear a wide-brimmed hat outdoors and limit direct sun through the car window. Ask your treating clinician when the treated skin is ready for sunscreen, make-up and active skincare. Contact them if pain or redness worsens or blisters appear.",
         "date": "2026-09-16",
         "readMinutes": 7,
         "sections": [
@@ -1280,15 +1281,13 @@
             "heading": "Before you book: what the first consultation should cover",
             "body": [
               "A first visit works best when you arrive with a short, specific list rather than a vague sense that you \"want to look better.\" Bring any relevant medical history — previous surgeries, current medication, allergies — and a plain description of what bothers you and why, in your own words. A consultation that only asks about your budget in the first five minutes is worth being cautious about.",
-              "A well-run first consultation should walk you through what the procedure can and cannot realistically change, what recovery involves in practical terms, and what happens if the result needs adjustment later. If you want the fuller list of questions to bring, our [consultation checklist](magazine/cosmetic-consultation-checklist-kuala-lumpur) goes through it step by step. For a Sri Hartamas clinic specifically, it is also reasonable to ask which languages the surgeon and nursing team consult in — many practices here see patients in English, Bahasa Malaysia and Mandarin, which matters if a family member is joining you to help translate."
+              "Bring your questions about total fees, time away from work and the first review. Ask the doctor which options fit your medical history and what would happen if your recovery differs from the plan. You can use our [consultation checklist](magazine/cosmetic-consultation-checklist-kuala-lumpur/) to make notes."
             ]
           },
           {
             "heading": "Getting there and getting in",
             "body": [
-              "Most Sri Hartamas clinics sit within a few minutes' walk of Plaza Damas or the Hartamas commercial belt, and several buildings offer complimentary parking for patients — worth confirming when you book, since visitor parking in the area fills up during lunch hours and weekends. If you are relying on ride-hailing, share the building name rather than just the street; several clinics in this area sit inside larger commercial blocks where the exact entrance is not obvious from the road.",
-              "Arrive slightly earlier than your appointment time for a first visit. You will usually need to fill in a short medical history form on-site, and rushing through it defeats the point of an unhurried consultation. If English is not your first language, ask when booking whether an interpreter or a bilingual staff member will be available — most practices in this area can arrange it with a little notice.",
-              "It is also worth asking, before you travel, roughly how long the visit will take. A straightforward non-surgical consultation might run thirty minutes, while a surgical consultation that includes an examination and photographs can take closer to an hour. Knowing this in advance means you are not watching the clock through a conversation that deserves your full attention."
+              "Use the building name and street when booking a ride: Lot 22-1, Wisma Rapid, Jalan 30/70A, Desa Sri Hartamas, 50480 Kuala Lumpur. Ask reception to confirm the entrance, current parking arrangements and appointment time before travelling."
             ],
             "image": "/images/magazine/sri-hartamas-cosmetic-clinics-first-visit-guide-b1.webp",
             "imageAlt": "A calm consultation room with a desk and two chairs in a Kuala Lumpur clinic",
@@ -1315,7 +1314,7 @@
             "heading": "Starting with a clear conversation",
             "body": [
               "Sri Hartamas gives patients an unusual amount of choice within a small radius, and that is a genuine advantage — but only if you use it to compare properly rather than defaulting to whichever clinic is closest to where you parked. If you are weighing up your first visit to our [Sri Hartamas clinic](sri-hartamas-cosmetic-surgery), the most useful thing you can do beforehand is write down what you actually want answered.",
-              "Our team can talk you through what a first consultation involves and help you decide whether a non-surgical option or a more involved procedure fits what you are looking for. [Get in touch](contact) to arrange a time that works for you."
+              "For bookings and general enquiries, [contact reception](contact/) or use WhatsApp. Reception can help in English, Mandarin, Malay and Korean. Ask reception to confirm language arrangements for your appointment. Take questions about suitability, medicines and risks to the doctor."
             ]
           }
         ]
@@ -2601,7 +2600,7 @@
       },
       "liftComparison": {
         "title": "HIFU, Sculpt Pro or Titanium Ultrasound? An honest guide to choosing a non-surgical lift",
-        "excerpt": "Comparing HIFU, Sculpt Pro or Titanium in Kuala Lumpur? Check the device on your quote, the area it covers and what to ask about results, recovery and follow-up.",
+        "excerpt": "ONDA vs HIFU: ONDA uses microwaves and HIFU uses focused ultrasound. Ask your clinician whether loose skin or local fullness explains the contour you want to change before comparing device quotes.",
         "date": "2026-08-02",
         "readMinutes": 6,
         "sections": [
@@ -2988,43 +2987,31 @@
       },
       "dripTruth": {
         "title": "What an IV drip can and cannot do for your skin — and the questions that keep it safe",
-        "excerpt": "An infusion is a medical procedure, not a menu item. What actually reaches your bloodstream, why 'whitening' is the wrong expectation, the screening question that matters especially in Malaysia, and how to tell a safe drip from a risky one.",
+        "excerpt": "An IV infusion puts a preparation directly into a vein. A label such as “whitening drip” does not identify its ingredients, establish a skin-lightening benefit or tell you whether that use is approved in Malaysia.",
         "date": "2026-08-13",
         "readMinutes": 6,
         "sections": [
           {
-            "heading": "What actually goes into your vein",
+            "heading": "What is in the infusion?",
             "body": [
-              "An intravenous infusion delivers fluid and nutrients straight into the bloodstream, bypassing digestion. That is the entire mechanical advantage: absorption is not limited by the gut, so blood levels rise faster and higher than a tablet can achieve. It genuinely matters for people who are dehydrated, who absorb poorly, or who have a documented deficiency.",
-              "What it is not is a shortcut past the ordinary requirements of healthy skin. If you eat reasonably and absorb normally, much of what is infused beyond your body's needs is simply cleared by your kidneys. A [wellness drip](treatments/whitening-drip) can be a sensible part of a plan; it does not replace one."
+              "If a quote lists glutathione or vitamin C, ask for the label of the exact preparation. An ingredient name alone cannot tell you whether that product was made for injection or what it is approved to treat.",
+              "Ask for the product name, registration number and approved product information. Check the exact formulation in Malaysia’s National Pharmaceutical Regulatory Agency (NPRA) register. A registered medicine may be approved for a different indication."
             ]
           },
           {
-            "heading": "'Whitening' is the wrong expectation",
+            "heading": "How can I check a Malaysian registration?",
             "body": [
-              "The honest position is that evidence for infusions permanently lightening skin tone is limited, and regulators in several countries have cautioned about injectable products marketed for skin lightening. What people often notice after a drip — a fresher, more hydrated, slightly brighter look — is real but largely reflects hydration and general wellbeing, and it is temporary.",
-              "Pigmentation itself behaves differently. As our guide to [what pico laser really does for pigmentation](magazine/what-pico-laser-does-for-pigmentation-melasma) explains, brown patches are the output of pigment cells responding to sun, heat, hormones and old inflammation. Nothing delivered through a vein switches those triggers off, which is why a drip cannot substitute for targeted treatment and daily sun protection."
+              "Use the [NPRA QUEST3+ product search](https://quest3plus.bpfk.gov.my/pmo2/) and check the approved product information with a pharmacist. Record status can change. Source checked 10 December 2026.",
+              "No. Match the product, formulation and route to its Malaysian registration and read the approved indications. An oral or topical product record cannot establish approval for IV cosmetic use.",
+              "Malaysia’s NPRA explains how to recognise a registered medicine in its [product registration FAQ](https://npra.gov.my/index.php/en/component/content/article/37-english/faq/623-product-registration.html?Itemid=437). Check the registration number against the label. For the proposed cosmetic use, ask to see the indication in the approved product information."
             ]
           },
           {
-            "heading": "Safety is about who gives it, not what is in the bag",
+            "heading": "Which risks need medical attention?",
             "body": [
-              "Any infusion involves a cannula into a vein, prescription-only substances and a period where something is entering your circulation continuously. That means it should be prescribed after a medical assessment, prepared sterilely, given where someone can manage a reaction, and documented. Infusions delivered in hotel rooms or homes by staff without medical backup remove exactly the safety net that makes the procedure reasonable.",
-              "So judge the setting, not the marketing. Was your medical history actually taken? Is there a doctor on the premises during the infusion? Do they tell you precisely what is in the bag and at what dose? Anyone promising permanent whitening, or willing to skip the assessment because you asked for a specific drip, has told you what kind of clinic they are — the same reasoning we apply in our [first consultation checklist](magazine/cosmetic-consultation-checklist-kuala-lumpur)."
-            ]
-          },
-          {
-            "heading": "The screening question that matters here",
-            "body": [
-              "One point deserves particular attention in Malaysia. High-dose intravenous vitamin C is not considered safe for people with G6PD deficiency, because it can trigger the breakdown of red blood cells. Malaysia screens newborns for G6PD deficiency, so many people here already know their status — and it is exactly the sort of thing that never comes up if nobody asks.",
-              "Tell the clinic your status before any high-dose vitamin infusion; if you do not know it, ask whether you should be tested first. The same applies to kidney or heart conditions, which change how a fluid load is handled, and to pregnancy or breastfeeding. A clinic that asks these questions before selling you a package is doing its job; one that does not is treating a medical procedure as retail."
-            ]
-          },
-          {
-            "heading": "Where a drip honestly fits",
-            "body": [
-              "Used sensibly, an infusion is a supportive measure: rehydration after illness or heavy exertion, correcting a deficiency your doctor has identified, or a wellbeing boost you understand to be temporary. That is a fair, modest claim — and modest claims are the ones that survive contact with reality.",
-              "What it cannot do is outrun the sun. Near the equator, UV is working on your skin all year, and daily broad-spectrum sunscreen protects tone far more reliably than anything infused — our [tropical-climate skin guide](magazine/cosmetic-surgery-recovery-tropical-climate-kuala-lumpur) explains why. If brightness is your goal, ask what the plan looks like without the drip; if there is no plan without it, you are being sold a product rather than an outcome. You can see how each option fits among [our treatments](treatments) before deciding."
+              "Risks include allergic reactions and infection. A supplement labelled for oral use is not an injectable preparation. Ask a doctor to check the ingredients, route and indication together.",
+              "After an infusion, seek urgent medical care for breathing difficulty, faintness or rapidly worsening symptoms. For increasing pain or redness at the infusion site, contact a clinician promptly.",
+              "If uneven pigmentation is your concern, ask a doctor what may be causing it and what options have evidence for your skin condition."
             ]
           }
         ]

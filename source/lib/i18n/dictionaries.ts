@@ -9,7 +9,17 @@ type MagazineSection = {
   imageAlt?: string;
   subsections?: { heading: string; body: string[] }[];
 };
-export type Dictionary = Omit<EnglishDictionary, "magazine"> & {
+type ProcedureFAQ = {
+  q: string;
+  a: string;
+  magazineFeatured?: boolean;
+  afterRecovery?: boolean;
+  askReception?: boolean;
+};
+export type Dictionary = Omit<EnglishDictionary, "magazine" | "procedures"> & {
+  procedures: {
+    [K in keyof EnglishDictionary["procedures"]]: Omit<EnglishDictionary["procedures"][K], "faq"> & { faq: ProcedureFAQ[] };
+  };
   magazine: Omit<EnglishDictionary["magazine"], "posts"> & {
     posts: Omit<EnglishDictionary["magazine"]["posts"], "picoLaserAftercare"> & {
       picoLaserAftercare: Omit<EnglishDictionary["magazine"]["posts"]["picoLaserAftercare"], "sections" | "dateModified"> & {

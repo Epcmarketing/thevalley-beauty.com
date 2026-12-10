@@ -87,6 +87,7 @@ export default async function PostPage({
       day: "numeric",
     });
 
+  const leadInHeader = (locale === "en" || locale === "zh") && (post.key === "liftComparison" || post.key === "picoLaserAftercare");
   const pageUrl = `${SITE_URL}${contentUrlPath(locale, `magazine/${slug}`)}`;
   const graph = {
     "@context": "https://schema.org",
@@ -148,6 +149,7 @@ export default async function PostPage({
           <h1 className="mx-auto mt-5 max-w-2xl font-display text-[2.35rem] font-medium leading-[1.12] text-ivory text-balance break-keep lg:text-[3.4rem] lg:leading-[1.08]">
             {p.title}
           </h1>
+          {leadInHeader && <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-ivory/90">{p.excerpt}</p>}
           <div className="mt-7 flex items-center justify-center gap-3 text-[11px] tracking-[0.16em] uppercase text-ivory/55">
             <span>{fmt(p.date)}</span>
             <span className="h-3 w-px bg-ivory/30" />
@@ -172,9 +174,9 @@ export default async function PostPage({
       {/* ── Body ── */}
       <div className="mx-auto max-w-[44rem] px-6 py-14 lg:px-8 lg:py-20">
         {/* Lead */}
-        <p className="font-display text-2xl leading-[1.5] text-ink text-balance lg:text-[1.7rem]">
+        {!leadInHeader && <p className="font-display text-2xl leading-[1.5] text-ink text-balance lg:text-[1.7rem]">
           {p.excerpt}
-        </p>
+        </p>}
         <div className="mt-10 hairline" />
 
         {p.sections.map((s, i) => (

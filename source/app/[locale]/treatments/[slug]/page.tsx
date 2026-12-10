@@ -92,6 +92,7 @@ export default async function TreatmentPage({
   const localizedSeo = treatmentSeo[treatment.key as keyof typeof treatmentSeo][locale];
   const bodyHeadings = localizedSeo?.headings;
   const faq = proc.faq;
+  const recoveryQuestion = faq.find(f => f.afterRecovery);
   const base = localeBase(locale);
   const home = base || "/";
   const categoryLabel = treatment.category === "surgical" ? ui.surgical : ui.nonSurgical;
@@ -224,7 +225,17 @@ export default async function TreatmentPage({
             {/* Recovery */}
             <section className="mt-14 border-t border-sand pt-10">
               <h2 className="text-[11px] tracking-[0.28em] uppercase text-gold">{bodyHeadings?.recovery ?? ui.recovery}</h2>
+              {slug === "rhinoplasty" && (locale === "en" || locale === "zh") && (
+                <h3 className="mt-5 font-display text-xl">{locale === "en" ? "How much time off work should I plan after rhinoplasty?" : "隆鼻后要请几天假才能上班？"}</h3>
+              )}
               <p className="mt-5 text-lg leading-relaxed text-ink-soft">{renderWithLinks(proc.recovery, base)}</p>
+              {recoveryQuestion && (
+                <div className="mt-5">
+                  <h3 className="font-display text-xl">{recoveryQuestion.q}</h3>
+                  <p className="mt-2 whitespace-pre-line leading-relaxed text-ink-soft">{recoveryQuestion.a}</p>
+                  <p className="mt-3 text-ink-soft">{locale === "en" ? "Reception and WhatsApp can help with bookings and general enquiries. Seek urgent medical care for an emergency." : "预约和一般询问可联系前台或 WhatsApp。紧急情况请立即求医。"}</p>
+                </div>
+              )}
               {locale === "ko" && slug === "rhinoplasty" && (
                 <p className="mt-5 text-lg leading-relaxed text-ink-soft">
                   {renderWithLinks("수술 후 부목을 착용하는 이유와 제거 당일의 과정은 [코수술 후 부목 착용과 제거 과정](magazine/rhinoplasty-splint-removal-kuala-lumpur/)에서 확인하실 수 있습니다.", base)}
@@ -286,10 +297,14 @@ export default async function TreatmentPage({
             <section className="mt-14 border-t border-sand pt-10">
               <h2 className="font-display text-3xl text-ink">{bodyHeadings?.faq ?? ui.faq}</h2>
               <dl className="mt-6 space-y-6">
-                {faq.map((f, i) => (
+                {faq.filter(f => f !== recoveryQuestion).map((f, i) => (
                   <div key={i}>
                     <dt className="font-display text-xl text-ink"><h3>{f.q}</h3></dt>
-                    <dd className="mt-2 text-base leading-relaxed text-ink-soft">{f.a}</dd>
+                    <dd className="mt-2 whitespace-pre-line text-base leading-relaxed text-ink-soft">{f.a}
+                      {f.askReception && (
+                        <a href={`https://wa.me/${WHATSAPP_NUMBER}`} className="mt-2 block text-gold-deep underline">{locale === "en" ? "Ask reception on WhatsApp" : "通过 WhatsApp 向前台询价"}</a>
+                      )}
+                    </dd>
                   </div>
                 ))}
               </dl>
