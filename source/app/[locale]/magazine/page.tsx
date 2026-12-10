@@ -90,6 +90,32 @@ export default async function MagazineIndex({
           </div>
         )}
 
+        {(locale === "en" || locale === "zh") && (
+          <section className="mb-14 grid gap-10 md:grid-cols-2">
+            <div>
+              <h2 className="mb-4 font-display text-3xl">{locale === "en" ? "Three questions before your KL consultation" : "吉隆坡面诊前的三个问题"}</h2>
+              {[...dict.localAreas.sriHartamas.faq, ...dict.procedures.hairRemoval.faq, ...dict.faq.items]
+                .filter(item => "magazineFeatured" in item && item.magazineFeatured)
+                .map(({ q, a }) => (
+                <details key={q} className="border-b border-sand py-3">
+                  <summary className="cursor-pointer">{q}</summary>
+                  <p className="pt-2 text-ink-soft">{a}</p>
+                </details>
+              ))}
+            </div>
+            <div>
+              <h2 className="mb-4 font-display text-3xl">{locale === "en" ? "Editor’s picks" : "编辑精选"}</h2>
+              <ul className="space-y-4">
+                {(locale === "en" ? ["liftComparison", "sriHartamasFirstVisit", "consultationChecklist"] : ["hairRemovalTruth", "sleepPositionRecovery", "sriHartamasFirstVisit"]).map(key => {
+                  const post = posts.find(item => item.key === key);
+                  return post && <li key={key}><Link className="underline" href={`${base}/magazine/${post.slug}`}>{dict.magazine.posts[post.key as PostKey].title}</Link></li>;
+                })}
+              </ul>
+            </div>
+          </section>
+        )}
+        {(locale === "en" || locale === "zh") && <h2 className="mb-6 font-display text-3xl">{locale === "en" ? "Latest articles" : "最新文章"}</h2>}
+
         <div className="grid gap-10 md:grid-cols-3">
           {[...posts]
             .sort((a, b) =>

@@ -252,6 +252,7 @@
     "title": "Frequently asked questions",
     "items": [
       {
+        "magazineFeatured": true,
         "q": "Is a consultation required before treatment?",
         "a": "Yes. Every procedure begins with a private consultation so the surgeon can assess your suitability, explain the options and agree a plan with you. Many concerns can also be addressed non-surgically."
       },
@@ -594,6 +595,7 @@
       "considerations": "Results vary with hair colour, thickness and skin type, and very light or fine hair responds less well. Maintenance sessions may be needed over time. We assess your hair and skin to set the device safely and to give you a realistic idea of the outcome. Patients often ask how many sessions they need. In our experience six to eight sessions, spaced four to six weeks apart, capture most of the visible hair cycle for the average patient. We confirm a patch test on a small area before starting, and we adjust pulse settings for sensitive skin tones to keep the treatment comfortable and safe.",
       "faq": [
         {
+          "magazineFeatured": true,
           "q": "How should I prepare for laser hair removal?",
           "a": "Avoid tanning and tell the clinician about medicines, skin conditions and recent treatments. Follow instructions on stopping waxing or plucking and when to shave. Keep the area clean, and contact the clinic before treatment if the skin is sunburned, broken or inflamed."
         },
@@ -2598,15 +2600,15 @@
       },
       "liftComparison": {
         "title": "HIFU, Sculpt Pro or Titanium Ultrasound? An honest guide to choosing a non-surgical lift",
-        "excerpt": "Three lifting technologies, three different mechanisms — and a lot of marketing noise. What each energy actually does to your skin, which concern each one genuinely suits, and the questions that get you an honest recommendation instead of a sales pitch.",
+        "excerpt": "Comparing HIFU, Sculpt Pro or Titanium in Kuala Lumpur? Check the device on your quote, the area it covers and what to ask about results, recovery and follow-up.",
         "date": "2026-08-02",
         "readMinutes": 6,
         "sections": [
           {
-            "heading": "'Which machine is best?' is the wrong question",
+            "heading": "Comparing HIFU, Onda and Titanium in Kuala Lumpur? Start with the device name",
             "body": [
-              "Every clinic has a favourite device, and every brochure claims a breakthrough. But lifting technologies are not ranked on a single ladder — they put energy into different layers of the skin, by different physical routes, and the right one depends on where your particular problem lives: loose support structure, thinning dermis, or a small pocket of fat blurring the line.",
-              "The honest question is not 'which is best' but 'which layer is my issue, and which energy reaches it'. That is exactly what an assessment determines — and it is why the same three machines can be the right answer for three different faces."
+              "If one quote says Onda and another says Sculpt Pro, ask each clinic to write down the manufacturer and model it would use. This guide compares the treatments listed on our site: HIFU, Sculpt Pro and Titanium Ultrasound. Check the device on your quotation before applying that comparison to your appointment.",
+              "Ask the clinician to show you which area they would treat and explain what change they expect there. If two plans cover different areas or include different numbers of visits, ask for the price of the full proposed course before comparing costs."
             ]
           },
           {
@@ -3509,7 +3511,7 @@
       "areaName": "Sri Hartamas",
       "eyebrow": "Sri Hartamas Clinic",
       "title": "Aesthetic Clinic in Desa Sri Hartamas, Kuala Lumpur",
-      "lead": "The Valley Beauty Medical Spa is located in Desa Sri Hartamas, Kuala Lumpur, Malaysia. Explore HIFU, skin treatments and cosmetic surgery, then arrange a consultation to discuss your goals and treatment suitability. We also welcome visitors from nearby Mont Kiara.",
+      "lead": "Visit The Valley Beauty Medical Spa at Lot 22-1, Wisma Rapid, Jalan 30/70A, Desa Sri Hartamas, Kuala Lumpur. If you’re coming from Mont Kiara, this is the clinic address to use. At your first visit, you can discuss the change you have in mind and ask for an individual quote.",
       "metaTitle": "Sri Hartamas Cosmetic Surgery Clinic | The Valley Beauty Medical Spa, KL",
       "metaDescription": "Cosmetic surgery and aesthetic medicine in Desa Sri Hartamas, Kuala Lumpur — liposuction, rhinoplasty, facelift, HIFU and laser. Multilingual care near Plaza Damas and Hartamas Shopping Centre.",
       "sections": [
@@ -3523,7 +3525,7 @@
         },
         {
           "heading": "What to expect at your Sri Hartamas consultation",
-          "body": "Use your consultation to discuss your goals, medical history, treatment suitability, possible risks and recovery. Ask for an individual quote and clarify the aftercare arrangements before deciding. You can browse our [treatment results](results/) and [patient reviews](reviews/) beforehand; individual outcomes vary."
+          "body": "Use your consultation to discuss your goals, medical history, treatment suitability, possible risks and recovery. Ask for an individual quote and clarify the aftercare arrangements before deciding. You can browse our [treatment results](results/) and [patient reviews](reviews/) beforehand; individual outcomes vary. Our [Sri Hartamas first-visit guide](magazine/sri-hartamas-cosmetic-clinics-first-visit-guide/) lists questions you can take to the appointment."
         },
         {
           "heading": "Finding us in Desa Sri Hartamas",
@@ -3532,6 +3534,7 @@
       ],
       "faq": [
         {
+          "magazineFeatured": true,
           "q": "Where exactly is the clinic in Sri Hartamas?",
           "a": "The Valley Beauty Medical Spa is at Lot 22-1, Wisma Rapid, Jalan 30/70A, Desa Sri Hartamas, 50480 Kuala Lumpur, Malaysia. Contact the team if you need directions or building access details."
         },
