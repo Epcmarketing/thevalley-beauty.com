@@ -1,3 +1,4 @@
+import { consultationGuide } from "@/lib/consultationGuides";
 import Link from "next/link";
 import treatmentSeo from "@/lib/treatmentSeo.json";
 import { CaseCarousel } from "@/components/CaseCarousel";
@@ -91,7 +92,11 @@ export default async function TreatmentPage({
   const isEnglishHifu = locale === "en" && slug === "hifu-lifting";
   const localizedSeo = treatmentSeo[treatment.key as keyof typeof treatmentSeo][locale];
   const bodyHeadings = localizedSeo?.headings;
-  const faq = proc.faq;
+  const guide = consultationGuide(locale, slug);
+  const faq = guide?.index === undefined ? proc.faq : proc.faq.map((f, i) =>
+    i === guide.index ? { ...f, q: guide.title!, a: guide.answer!, afterRecovery: f.afterRecovery || slug === "breast-implant" } : f
+  );
+  const chinQuestion = slug === "chin-implant" && guide?.index !== undefined ? faq[guide.index] : undefined;
   const recoveryQuestion = faq.find(f => f.afterRecovery);
   const base = localeBase(locale);
   const home = base || "/";
@@ -166,6 +171,7 @@ export default async function TreatmentPage({
             {localizedSeo?.h1 ?? (locale === "en" ? (isEnglishHifu ? "HIFU Treatment in Kuala Lumpur" : item.name + " in Kuala Lumpur") : (locale === "zh" && slug === "body-sculpting" ? "吉隆坡非手术身体塑形" : item.name))}
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ivory/75">{proc.overview}</p>
+          {slug === "pico-laser" && guide && <div className="mt-6 max-w-2xl text-lg leading-relaxed text-ivory/75">{guide.content}</div>}
           {locale === "en" && <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ivory/75">Visit The Valley Beauty Medical Spa in Desa Sri Hartamas, Kuala Lumpur, Malaysia. We welcome visitors from Mont Kiara and Bangsar at our Sri Hartamas location. Discuss your goals and a personalised treatment plan during your consultation.</p>}
           <Link
             href={`${base}/contact`}
@@ -216,6 +222,10 @@ export default async function TreatmentPage({
               )}
             </section>
 
+            {chinQuestion && <section className="mt-14 border-t border-sand pt-10">
+              <h3 className="font-display text-xl">{chinQuestion.q}</h3>
+              <div className="mt-2 whitespace-pre-line leading-relaxed text-ink-soft">{guide?.content}</div>
+            </section>}
             {/* What the procedure involves */}
             <section className="mt-14 border-t border-sand pt-10">
               <h2 className="text-[11px] tracking-[0.28em] uppercase text-gold">{bodyHeadings?.how ?? ui.how}</h2>
@@ -226,13 +236,15 @@ export default async function TreatmentPage({
             <section className="mt-14 border-t border-sand pt-10">
               <h2 className="text-[11px] tracking-[0.28em] uppercase text-gold">{bodyHeadings?.recovery ?? ui.recovery}</h2>
               {slug === "rhinoplasty" && (locale === "en" || locale === "zh") && (
-                <h3 className="mt-5 font-display text-xl">{locale === "en" ? "How much time off work should I plan after rhinoplasty?" : "隆鼻后要请几天假才能上班？"}</h3>
+                <h3 className="mt-5 font-display text-xl">{locale === "en" ? "How much time off work should I plan after rhinoplasty?" : "马来西亚隆鼻要请几天假？"}</h3>
               )}
-              <p className="mt-5 text-lg leading-relaxed text-ink-soft">{renderWithLinks(proc.recovery, base)}</p>
+              {slug === "rhinoplasty" && guide ? <div className="mt-5 text-lg leading-relaxed text-ink-soft">{guide.content}</div> :
+                <p className="mt-5 text-lg leading-relaxed text-ink-soft">{renderWithLinks(proc.recovery, base)}</p>}
               {recoveryQuestion && (
                 <div className="mt-5">
                   <h3 className="font-display text-xl">{recoveryQuestion.q}</h3>
-                  <p className="mt-2 whitespace-pre-line leading-relaxed text-ink-soft">{recoveryQuestion.a}</p>
+                  {guide ? <div className="mt-2 whitespace-pre-line leading-relaxed text-ink-soft">{guide.content}</div> :
+                    <p className="mt-2 whitespace-pre-line leading-relaxed text-ink-soft">{recoveryQuestion.a}</p>}
                   <p className="mt-3 text-ink-soft">{locale === "en" ? "Reception and WhatsApp can help with bookings and general enquiries. Seek urgent medical care for an emergency." : "预约和一般询问可联系前台或 WhatsApp。紧急情况请立即求医。"}</p>
                 </div>
               )}
@@ -297,11 +309,11 @@ export default async function TreatmentPage({
             <section className="mt-14 border-t border-sand pt-10">
               <h2 className="font-display text-3xl text-ink">{bodyHeadings?.faq ?? ui.faq}</h2>
               <dl className="mt-6 space-y-6">
-                {faq.filter(f => f !== recoveryQuestion).map((f, i) => (
+                {faq.filter(f => f !== recoveryQuestion && f !== chinQuestion).map((f, i) => (
                   <div key={i}>
                     <dt className="font-display text-xl text-ink"><h3>{f.q}</h3></dt>
-                    <dd className="mt-2 whitespace-pre-line text-base leading-relaxed text-ink-soft">{f.a}
-                      {f.askReception && (
+                    <dd className="mt-2 whitespace-pre-line text-base leading-relaxed text-ink-soft">{guide && guide.index === faq.indexOf(f) ? guide.content : f.a}
+                      {f.askReception && guide?.index !== faq.indexOf(f) && (
                         <a href={`https://wa.me/${WHATSAPP_NUMBER}`} className="mt-2 block text-gold-deep underline">{locale === "en" ? "Ask reception on WhatsApp" : "通过 WhatsApp 向前台询价"}</a>
                       )}
                     </dd>
